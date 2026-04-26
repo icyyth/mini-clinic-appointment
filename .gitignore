@@ -1,0 +1,39 @@
+# Phụ thuộc Composer
+/vendor/
+
+# File môi trường (chứa thông tin nhạy cảm)
+.env
+
+# Log files
+/storage/logs/*.log
+/storage/logs/*.log.*
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+.project
+.classpath
+
+# Composer
+composer.phar
+composer.lock
+
+# Backup files
+*.backup
+*.bak
+*.old
+*.orig
+
+# Debug logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp

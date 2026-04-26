@@ -1,0 +1,19 @@
+{
+    "name": "student/mini-clinic-appointment",
+    "description": "Week 2 Lab - Mini Clinic Appointment Registration App",
+    "type": "project",
+    "authors": [
+        {
+            "name": "icyyth",
+            "email": "thuhuyen19082005@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
